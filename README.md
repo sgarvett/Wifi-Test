@@ -7,6 +7,6 @@ In order for the script to run you must do the following:
 
 2. Give Terminal access to full disk in Settings>Privacy & Security>Full Disk Access
 
-3. Depending on the macOS version, ex. Ventura and above, you may need to change the permission of the script by opening Terminal and typing "sudo chmod +x (_file path_)".
+3. Depending on the macOS version, ex. Ventura and above, you may need to change the permission of the script by opening Terminal and typing "chmod +x (_file path_)".
 
 Once those conditions have been met double click on the script to run it. 
